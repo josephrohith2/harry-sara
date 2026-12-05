@@ -13,7 +13,7 @@ document.querySelectorAll("[data-qr-code]").forEach((target) => {
 
   if (!destination) {
     target.classList.add("qr-placeholder");
-    target.textContent = "Add RSVP link to activate";
+    target.textContent = "Add Google Form link to activate";
     return;
   }
 
