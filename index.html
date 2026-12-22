@@ -9,12 +9,12 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="style.css?v=2" />
+  <link rel="stylesheet" href="style.css?v=3" />
 </head>
 <body>
   <main class="invitation-shell">
     <section class="hero" id="home" aria-labelledby="couple-names">
-      <img class="hero-photo" src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&amp;fit=crop&amp;w=1800&amp;q=88" alt="" fetchpriority="high" />
+      <img class="hero-photo" src="assets/hero-confetti.jpeg" alt="" fetchpriority="high" />
       <div class="hero-shade" aria-hidden="true"></div>
       <div class="hero-content">
         <p class="hero-overline">Together with our families</p>
@@ -44,16 +44,29 @@
       </div>
       <div class="moments-grid">
         <figure class="moment moment-tall">
-          <img src="https://images.unsplash.com/photo-1523438885200-e635ba2c371e?auto=format&amp;fit=crop&amp;w=900&amp;q=82" alt="A couple sharing a quiet moment outdoors" loading="lazy" />
+          <img src="assets/story-meadow.jpeg" alt="Harry and Sara sharing a quiet moment in a meadow" loading="lazy" />
         </figure>
         <figure class="moment">
-          <img src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&amp;fit=crop&amp;w=700&amp;q=82" alt="Wedding flowers in warm natural light" loading="lazy" />
+          <img src="assets/story-travel.jpeg" alt="Harry and Sara on a trip together" loading="lazy" />
         </figure>
         <figure class="moment">
-          <img src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&amp;fit=crop&amp;w=700&amp;q=82" alt="An intimate wedding celebration" loading="lazy" />
+          <img src="assets/story-engagement.jpeg" alt="Harry and Sara enjoying an engagement photo session" loading="lazy" />
         </figure>
       </div>
       <p class="gallery-caption">Love, laughter &amp; all the little things.</p>
+    </section>
+
+    <section class="film-section section-pad" aria-labelledby="film-title">
+      <div class="section-heading">
+        <p class="eyebrow">A moving memory</p>
+        <h2 id="film-title">A little film of us</h2>
+        <p>A favorite moment, saved to watch again.</p>
+      </div>
+      <video class="couple-film" controls muted playsinline preload="metadata" poster="assets/video-poster.jpeg" aria-label="A video memory of Harry and Sara">
+        <source src="assets/couple-film.mp4" type="video/mp4" />
+        Your browser does not support the video. Please try a recent version of Chrome, Safari, or Firefox.
+      </video>
+      <p class="film-download">If playback fails, <a href="assets/couple-film.mp4" download>download the video</a>.</p>
     </section>
 
     <section class="celebration section-pad" aria-labelledby="celebration-title">
@@ -79,6 +92,16 @@
           <p class="event-place">St. Mary's Syro Malabar Catholic Church, Vendore</p>
           <p class="event-address">St Mary's Church, Vendore, Amballur, Kerala 680302</p>
         </article>
+      </div>
+      <div class="celebration-gallery">
+        <figure>
+          <img src="assets/ceremony.jpeg" alt="A priest leading the wedding ceremony at the church" loading="lazy" />
+          <figcaption>A meaningful moment at the altar</figcaption>
+        </figure>
+        <figure>
+          <img src="assets/family.jpeg" alt="Harry and Sara celebrating with their family" loading="lazy" />
+          <figcaption>Surrounded by family and love</figcaption>
+        </figure>
       </div>
     </section>
 
@@ -131,7 +154,7 @@
     </section>
 
     <section class="closing" aria-labelledby="closing-title">
-      <img class="closing-photo" src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&amp;fit=crop&amp;w=1400&amp;q=85" alt="" loading="lazy" />
+      <img class="closing-photo" src="assets/closing-dance.jpeg" alt="" loading="lazy" />
       <div class="closing-shade" aria-hidden="true"></div>
       <div class="closing-content">
         <p class="eyebrow">With love</p>

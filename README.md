@@ -5,7 +5,7 @@ A photo-led, single-page wedding invitation template inspired by the supplied vi
 ## Customize the invitation
 
 1. Edit the names, date, welcome copy, and event details in [index.html](./index.html).
-2. Replace the sample Unsplash photo URLs in [index.html](./index.html) with the couple's own approved, web-hosted photos. The large hero and closing photos are full-bleed backdrops; the three story photos form the gallery.
+2. The invitation now uses the couple's photos in the `assets` folder. Replace or update those files to change the hero, story gallery, video poster, ceremony/family images, or closing image. Keep the filenames referenced in [index.html](./index.html), or update the matching paths there.
 3. Verify the ceremony and reception addresses, then update the Maps links in [index.html](./index.html) and matching QR destinations in [script.js](./script.js).
 4. To show the embedded RSVP form and activate its QR code, set `GOOGLE_FORM_URL` in [script.js](./script.js) to the public Google Forms responder URL (the `/viewform` link, not the edit link). Ensure guests are allowed to respond. Until configured, the form section stays hidden and the RSVP QR displays a placeholder.
 5. Adjust the paper, ink, and champagne colors and responsive layout in [style.css](./style.css), and update the page title and description in the `<head>` of [index.html](./index.html).
@@ -26,5 +26,6 @@ Import the repository, choose the **Other** framework preset, and deploy with no
 
 ## Notes
 
-- Sample photos, Google Fonts, and the QR-code library load from external hosts, so an internet connection is needed to see them. Replace sample photos with approved images before sharing the invitation.
+- Google Fonts and the QR-code library load from external hosts, so an internet connection is needed for those enhancements. Photos and video are served from the local `assets` folder.
+- The couple photos and `couple-film.mp4` are stored locally in `assets`; the video is muted by default and guests can play it with the on-screen controls.
 - Confirm venue names, addresses, and RSVP settings before sharing the invitation.
