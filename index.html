@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="theme-color" content="#f5f1e9" />
+  <meta name="theme-color" content="#160b0e" />
   <meta name="description" content="Harry and Sara invite you to celebrate their wedding in Pallikunnu, Kerala on 24 December 2026." />
   <title>Harry &amp; Sara | Wedding Invitation</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -13,6 +13,15 @@
 </head>
 <body>
   <main class="invitation-shell">
+    <section class="invitation-gate" data-invitation-gate hidden aria-labelledby="gate-title">
+      <p class="gate-kicker">You are invited</p>
+      <h2 id="gate-title"><span>Harry</span><span>Sara</span></h2>
+      <img src="assets/story-meadow.jpeg" alt="Harry and Sara together outdoors" />
+      <p class="gate-prompt">Open the invitation</p>
+      <button class="seal-button" type="button" data-open-invitation>Open our invitation</button>
+      <p class="gate-date">Thursday <span>·</span> 24 December 2026</p>
+    </section>
+    <div class="petal-field" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
     <section class="hero" id="home" aria-labelledby="couple-names">
       <img class="hero-photo" src="assets/hero-confetti.jpeg" alt="" fetchpriority="high" />
       <div class="hero-shade" aria-hidden="true"></div>
@@ -55,6 +64,14 @@
           <img src="assets/story-engagement.jpeg" alt="Harry and Sara enjoying an engagement photo session" loading="lazy" />
           <figcaption>The beginning of forever</figcaption>
         </figure>
+        <figure class="moment">
+          <img src="assets/closing-dance.jpeg" alt="Harry and Sara dancing together at their celebration" loading="lazy" />
+          <figcaption>All dressed up</figcaption>
+        </figure>
+        <figure class="moment">
+          <img src="assets/family.jpeg" alt="Harry and Sara celebrating with family" loading="lazy" />
+          <figcaption>Our people</figcaption>
+        </figure>
       </div>
       <p class="gallery-caption">Love, laughter &amp; all the little things.</p>
     </section>
@@ -71,6 +88,17 @@
       </video>
       <p class="film-credit">Harry &amp; Sara <span>·</span> A wedding film</p>
       <p class="film-download">If playback fails, <a href="assets/couple-film.mp4" download>download the video</a>.</p>
+    </section>
+
+    <section class="music-section section-pad" aria-labelledby="music-title">
+      <div class="section-heading">
+        <p class="eyebrow">Our favourite tune</p>
+        <h2 id="music-title">A song for us</h2>
+        <p>Press play and enjoy a little music as you explore our invitation.</p>
+      </div>
+      <div class="music-player">
+        <iframe src="https://www.youtube-nocookie.com/embed/1HPL0aQNPsU?rel=0" title="Harry and Sara's wedding song" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="origin" allowfullscreen loading="lazy"></iframe>
+      </div>
     </section>
 
     <section class="celebration section-pad" aria-labelledby="celebration-title">
@@ -113,7 +141,7 @@
       <div class="section-heading">
         <p class="eyebrow">A little help on the day</p>
         <h2 id="scan-title">Scan for the details</h2>
-        <p>Find each venue or confirm your attendance with a quick scan.</p>
+        <p>Find your way to the celebration with a quick scan.</p>
       </div>
       <div class="qr-grid">
         <article class="qr-card">
@@ -133,27 +161,13 @@
           </div>
         </article>
         <article class="qr-card">
-          <div class="qr-code-box qr-placeholder" data-qr-code="rsvp" role="img" aria-label="RSVP QR code placeholder">Add Google Form link to activate</div>
+          <div class="qr-code-box qr-placeholder" data-qr-code="rsvp" role="img" aria-label="RSVP details coming soon">Coming soon</div>
           <div class="qr-card-copy">
             <p class="qr-label">03 · RSVP</p>
-            <h3>Confirm attendance</h3>
-            <p class="qr-note" data-rsvp-note>Connect the Google Form link to show the RSVP form here.</p>
+            <h3>RSVP details</h3>
+            <p class="qr-note">Coming soon</p>
           </div>
         </article>
-      </div>
-    </section>
-
-    <section class="rsvp-section section-pad" data-rsvp-section aria-labelledby="rsvp-title" hidden>
-      <div class="section-heading">
-        <p class="eyebrow">Kindly respond</p>
-        <h2 id="rsvp-title">Will you join us?</h2>
-        <p>Please let us know if you can celebrate with us. Your response will be sent securely through our Google Form.</p>
-      </div>
-      <div class="rsvp-form-wrap">
-        <iframe class="rsvp-form" data-rsvp-frame title="Harry and Sara wedding RSVP form" loading="lazy" hidden></iframe>
-        <p class="rsvp-direct-link" data-rsvp-direct-wrap hidden>
-          If the form does not load, <a data-rsvp-direct target="_blank" rel="noopener">open the RSVP form in a new tab</a>.
-        </p>
       </div>
     </section>
 
