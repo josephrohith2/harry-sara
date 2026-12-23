@@ -116,8 +116,8 @@ body { margin: 0; background: #10080a; color: var(--ink); font-family: var(--san
 .celebration-gallery img { display: block; width: 100%; height: 260px; object-fit: cover; object-position: center 40%; }
 .celebration-gallery figcaption { padding-top: 8px; color: var(--muted); font: italic .8rem var(--serif); text-align: center; }
 
-.scan-section { background: var(--blush); }
-.scan-section .section-heading { margin-bottom: 30px; }
+.venue-directions { margin-top: 58px; padding-top: 58px; border-top: 1px solid var(--line); }
+.venue-directions .section-heading { margin-bottom: 30px; }
 .qr-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
 .qr-card { display: grid; justify-items: center; align-content: start; gap: 15px; min-width: 0; padding: 19px 13px 21px; border: 1px solid var(--line); background: rgba(255, 242, 233, .035); text-align: center; }
 .qr-code-box { display: grid; width: min(100%, 174px); aspect-ratio: 1; place-items: center; overflow: hidden; padding: 9px; background: #fff; color: var(--muted); font-size: .62rem; line-height: 1.5; }
