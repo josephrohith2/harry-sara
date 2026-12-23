@@ -43,13 +43,13 @@ body { margin: 0; background: #10080a; color: var(--ink); font-family: var(--san
 .petal-field i:nth-child(12) { --x: 30; --duration: 22s; --delay: -16s; }
 @keyframes petal-fall { to { transform: translate3d(50px, 110vh, 0) rotate(540deg); } }
 
-.hero { position: relative; display: grid; min-height: min(940px, 100svh); min-height: max(690px, min(940px, 100svh)); place-items: center; overflow: hidden; padding: 70px 24px 98px; color: #fffaf2; text-align: center; isolation: isolate; }
+.hero { position: relative; display: grid; min-height: min(940px, 100svh); min-height: max(690px, min(940px, 100svh)); place-items: center; align-items: start; overflow: hidden; padding: 70px 24px 98px; color: #fffaf2; text-align: center; isolation: isolate; }
 .hero::before, .closing::before { position: absolute; z-index: 1; inset: 18px; border: 1px solid rgba(229, 201, 156, .68); content: ""; pointer-events: none; }
 .hero-photo, .closing-photo { position: absolute; z-index: -2; inset: 0; width: 100%; height: 100%; object-fit: cover; }
 .hero-photo, .closing-photo, .moment img, .celebration-gallery img { filter: saturate(.94) sepia(.035); }
 .hero-photo { object-position: center 40%; }
 .hero-shade { position: absolute; z-index: -1; inset: 0; background: linear-gradient(180deg, rgba(30, 31, 28, .13) 0%, rgba(30, 31, 28, .2) 38%, rgba(24, 27, 24, .72) 100%); }
-.hero-content { position: relative; z-index: 2; width: min(100%, 560px); margin: auto; text-shadow: 0 2px 18px rgba(0, 0, 0, .3); }
+.hero-content { position: relative; z-index: 2; width: min(100%, 560px); margin: 0 auto; padding-top: clamp(28px, 7vh, 72px); text-shadow: 0 2px 18px rgba(0, 0, 0, .3); }
 .hero-overline, .eyebrow { margin: 0; font-size: .65rem; font-weight: 500; letter-spacing: .24em; text-transform: uppercase; }
 .hero-overline { color: #f4e7d0; }
 .hero-ornament { display: block; margin: 27px 0 15px; color: #e3c99f; font-size: .9rem; }
@@ -70,6 +70,7 @@ body { margin: 0; background: #10080a; color: var(--ink); font-family: var(--san
 .welcome { background: var(--paper); text-align: center; }
 .eyebrow { color: var(--accent); }
 .welcome h2, .section-heading h2 { margin: 12px 0 16px; color: var(--ink); font: 400 clamp(2rem, 7vw, 3.25rem)/1.18 var(--serif); }
+.welcome h2.welcome-quote { max-width: 650px; margin-right: auto; margin-left: auto; font-size: clamp(1.55rem, 5.2vw, 2.6rem); }
 .welcome h2 em { color: var(--accent); font-weight: 400; }
 .welcome-copy { max-width: 440px; margin: 0 auto; color: var(--muted); font-size: .82rem; line-height: 1.9; }
 .tiny-flourish { display: block; margin-top: 25px; color: var(--accent); font-size: 1rem; }
@@ -96,10 +97,6 @@ body { margin: 0; background: #10080a; color: var(--ink); font-family: var(--san
 .film-download { margin: 8px 0 0; color: #d4c1b8; font-size: .72rem; text-align: center; }
 .film-download a { color: #f0d5a8; text-underline-offset: 3px; }
 
-.music-section { background: var(--paper); }
-.music-player { width: min(100%, 620px); margin: 0 auto; overflow: hidden; border: 1px solid var(--line); border-radius: 14px; background: var(--paper-deep); box-shadow: 0 16px 42px rgba(0, 0, 0, .28); }
-.music-player iframe { display: block; width: 100%; aspect-ratio: 16 / 9; border: 0; }
-
 .celebration { background: var(--paper); }
 .celebration .section-heading { margin-bottom: 31px; }
 .event-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
@@ -119,7 +116,7 @@ body { margin: 0; background: #10080a; color: var(--ink); font-family: var(--san
 
 .scan-section { background: var(--blush); }
 .scan-section .section-heading { margin-bottom: 30px; }
-.qr-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+.qr-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
 .qr-card { display: grid; justify-items: center; align-content: start; gap: 15px; min-width: 0; padding: 19px 13px 21px; border: 1px solid var(--line); background: rgba(255, 242, 233, .035); text-align: center; }
 .qr-code-box { display: grid; width: min(100%, 174px); aspect-ratio: 1; place-items: center; overflow: hidden; padding: 9px; background: #fff; color: var(--muted); font-size: .62rem; line-height: 1.5; }
 .qr-code-box canvas, .qr-code-box img { display: block; width: 100% !important; height: auto !important; }

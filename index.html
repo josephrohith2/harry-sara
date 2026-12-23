@@ -4,14 +4,17 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="theme-color" content="#160b0e" />
-  <meta name="description" content="Harry and Sara invite you to celebrate their wedding in Pallikunnu, Kerala on 24 December 2026." />
-  <title>Harry &amp; Sara | Wedding Invitation</title>
+  <meta name="description" content="Harry and Sara invite you to celebrate their wedding in Pallikunnu, Kerala on Jan 25th 2027." />
+  <title>With Mary’s faith and Joseph’s devotion | Harry &amp; Sara</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css?v=5" />
 </head>
 <body>
+  <audio id="background-music" data-background-music preload="auto" hidden>
+    <source src="assets/wedding-song.mp3" type="audio/mpeg" />
+  </audio>
   <main class="invitation-shell">
     <section class="invitation-gate" data-invitation-gate hidden aria-labelledby="gate-title">
       <p class="gate-kicker">You are invited</p>
@@ -19,7 +22,7 @@
       <img src="assets/story-meadow.jpeg" alt="Harry and Sara together outdoors" />
       <p class="gate-prompt">Open the invitation</p>
       <button class="seal-button" type="button" data-open-invitation>Open our invitation</button>
-      <p class="gate-date">Thursday <span>·</span> 24 December 2026</p>
+      <p class="gate-date">Monday <span>·</span> Jan 25th 2027</p>
     </section>
     <div class="petal-field" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
     <section class="hero" id="home" aria-labelledby="couple-names">
@@ -32,7 +35,7 @@
         <h1 id="couple-names"><span>Harry</span><i>&amp;</i><span>Sara</span></h1>
         <p class="hero-promise">the beginning of our forever</p>
         <div class="hero-divider" aria-hidden="true"><span></span><b>✦</b><span></span></div>
-        <p class="hero-date">Thursday <span>·</span> 24 December 2026</p>
+        <p class="hero-date">Monday <span>·</span> Jan 25th 2027</p>
         <p class="hero-location">Pallikunnu, Kerala</p>
       </div>
       <div class="scroll-cue" aria-hidden="true"><span>Scroll to explore</span><i></i></div>
@@ -40,7 +43,7 @@
 
     <section class="welcome section-pad" aria-labelledby="welcome-title">
       <p class="eyebrow">A celebration of love</p>
-      <h2 id="welcome-title">One beautiful day,<br /><em>shared with you.</em></h2>
+      <h2 id="welcome-title" class="welcome-quote">With Mary’s faith and Joseph’s devotion,<br /><em>we begin our forever—with Jesus at the heart of our home.</em></h2>
       <p class="welcome-copy">With grateful hearts, we invite you to join us as we begin a new chapter together. Your presence will make our day even more special.</p>
       <span class="tiny-flourish" aria-hidden="true">♡ &nbsp; ✦ &nbsp; ♡</span>
     </section>
@@ -69,29 +72,18 @@
           <figcaption>All dressed up</figcaption>
         </figure>
         <figure class="moment">
-          <img src="assets/family.jpeg" alt="Harry and Sara celebrating with family" loading="lazy" />
+          <img src="assets/our-people.jpeg" alt="Harry and Sara with their family and friends" loading="lazy" />
           <figcaption>Our people</figcaption>
         </figure>
       </div>
       <p class="gallery-caption">Love, laughter &amp; all the little things.</p>
     </section>
 
-    <section class="music-section section-pad" aria-labelledby="music-title">
-      <div class="section-heading">
-        <p class="eyebrow">Our favourite tune</p>
-        <h2 id="music-title">A song for us</h2>
-        <p>Press play and enjoy a little music as you explore our invitation.</p>
-      </div>
-      <div class="music-player">
-        <iframe src="https://www.youtube-nocookie.com/embed/1HPL0aQNPsU?rel=0" title="Harry and Sara's wedding song" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="origin" allowfullscreen loading="lazy"></iframe>
-      </div>
-    </section>
-
     <section class="celebration section-pad" aria-labelledby="celebration-title">
       <div class="section-heading">
         <p class="eyebrow">Save the date</p>
         <h2 id="celebration-title">The celebration</h2>
-        <p>Thursday, 24 December 2026<br />Pallikunnu, Kerala</p>
+        <p>Monday, Jan 25th 2027<br />Pallikunnu, Kerala</p>
       </div>
       <div class="event-list">
         <article class="event-card">
@@ -103,12 +95,12 @@
           <p class="event-address">Amballur - Chimminy Dam Rd, Pallikunnu, Kerala 680303</p>
         </article>
         <article class="event-card event-card-reception">
-          <p class="event-number">02 <span>·</span> Evening</p>
+          <p class="event-number">02 <span>·</span> Reception</p>
           <h3>Wedding reception</h3>
-          <p class="event-time">7:00 in the evening</p>
+          <p class="event-time">12:00 pm onwards</p>
           <div class="event-rule" aria-hidden="true"></div>
-          <p class="event-place">St. Mary's Syro Malabar Catholic Church, Vendore</p>
-          <p class="event-address">St Mary's Church, Vendore, Amballur, Kerala 680302</p>
+          <p class="event-place">Hall of Vendore Church</p>
+          <p class="event-address">Vendore Church Hall, Vendore, Amballur, Kerala 680302</p>
         </article>
       </div>
       <div class="celebration-gallery">
@@ -146,14 +138,6 @@
             <a class="qr-link" href="https://maps.google.com?ftid=0x3ba7fa72ce1b935b:0xaad8ab5a4eb1e299&amp;entry=gps&amp;shh=CAE&amp;lucs=,94231188,100821559,47071704,94218641,100849095,100838877,121816461,100798797&amp;g_st=iw" target="_blank" rel="noopener">Open in Maps</a>
           </div>
         </article>
-        <article class="qr-card">
-          <div class="qr-code-box qr-placeholder" data-qr-code="rsvp" role="img" aria-label="RSVP details coming soon">Coming soon</div>
-          <div class="qr-card-copy">
-            <p class="qr-label">03 · RSVP</p>
-            <h3>RSVP details</h3>
-            <p class="qr-note">Coming soon</p>
-          </div>
-        </article>
       </div>
     </section>
 
@@ -164,7 +148,7 @@
         <p class="eyebrow">With love</p>
         <h2 id="closing-title">We can't wait<br />to celebrate with you.</h2>
         <p class="closing-names">Harry <span>&amp;</span> Sara</p>
-        <p class="closing-date">24 · 12 · 2026</p>
+        <p class="closing-date">25 · 01 · 2027</p>
       </div>
     </section>
 
@@ -174,6 +158,6 @@
     </footer>
   </main>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js" defer></script>
-  <script src="script.js?v=2" defer></script>
+  <script src="script.js?v=3" defer></script>
 </body>
 </html>

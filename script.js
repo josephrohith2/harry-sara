@@ -32,10 +32,17 @@ document.querySelectorAll("[data-qr-code]").forEach((target) => {
 
 const invitationGate = document.querySelector("[data-invitation-gate]");
 const openInvitationButton = document.querySelector("[data-open-invitation]");
+const backgroundMusic = document.querySelector("[data-background-music]");
 
 if (invitationGate && openInvitationButton) {
   invitationGate.hidden = false;
   openInvitationButton.addEventListener("click", () => {
+    if (backgroundMusic) {
+      backgroundMusic.play().catch(() => {
+        // The audio controls remain available if the browser still blocks playback.
+      });
+    }
+
     invitationGate.classList.add("is-opening");
     window.setTimeout(() => {
       invitationGate.hidden = true;
