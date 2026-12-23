@@ -98,6 +98,7 @@ body { margin: 0; background: #10080a; color: var(--ink); font-family: var(--san
 .film-download a { color: #f0d5a8; text-underline-offset: 3px; }
 
 .celebration { background: var(--paper); }
+.celebration-intro { max-width: 440px; margin: 0 auto 42px; color: var(--muted); font: 400 .9rem/1.8 var(--serif); text-align: center; }
 .celebration .section-heading { margin-bottom: 31px; }
 .event-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
 .event-card { padding: 28px 22px 30px; border: 1px solid var(--line); background: rgba(255, 242, 233, .035); text-align: center; }
