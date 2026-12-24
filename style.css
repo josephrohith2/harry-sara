@@ -72,9 +72,11 @@ body { margin: 0; background: #10080a; color: var(--ink); font-family: var(--san
 .welcome h2, .section-heading h2 { margin: 12px 0 16px; color: var(--ink); font: 400 clamp(2rem, 7vw, 3.25rem)/1.18 var(--serif); }
 .welcome h2.welcome-quote { max-width: 650px; margin-right: auto; margin-left: auto; font-size: clamp(1.55rem, 5.2vw, 2.6rem); }
 .welcome h2.welcome-quote span { color: var(--accent); font-style: normal; font-weight: 400; }
+.welcome-photo { width: min(100%, 560px); margin: 18px auto 0; overflow: hidden; border: 1px solid var(--line); box-shadow: 0 16px 40px rgba(39, 31, 20, .12); }
+.welcome-photo img { display: block; width: 100%; height: auto; }
 .welcome h2 em { color: var(--accent); font-weight: 400; }
 .welcome-copy { max-width: 440px; margin: 0 auto; color: var(--muted); font-size: .82rem; line-height: 1.9; }
-.tiny-flourish { display: block; margin-top: 25px; color: var(--accent); font-size: 1rem; }
+.tiny-flourish { display: block; margin-top: 12px; color: var(--accent); font-size: 1rem; }
 
 .story { background: var(--blush); }
 .section-heading { max-width: 510px; margin: 0 auto 32px; text-align: center; }
@@ -100,6 +102,7 @@ body { margin: 0; background: #10080a; color: var(--ink); font-family: var(--san
 
 .celebration { background: var(--paper); }
 .celebration-intro { display: block; width: min(100%, 440px); max-width: 100%; margin: 0 auto 42px; color: var(--muted); font: 400 .9rem/1.8 var(--serif); text-align: center; }
+.welcome + .celebration { padding-top: 0; }
 .celebration .section-heading { margin-bottom: 31px; }
 .event-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
 .event-card { padding: 28px 22px 30px; border: 1px solid var(--line); background: rgba(255, 242, 233, .035); text-align: center; }
