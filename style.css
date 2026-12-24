@@ -74,6 +74,7 @@ body { margin: 0; background: #10080a; color: var(--ink); font-family: var(--san
 .welcome h2.welcome-quote span { color: var(--accent); font-style: normal; font-weight: 400; }
 .welcome-photo { width: min(100%, 560px); margin: 18px auto 0; overflow: hidden; border: 1px solid var(--line); box-shadow: 0 16px 40px rgba(39, 31, 20, .12); }
 .welcome-photo img { display: block; width: 100%; height: auto; }
+.welcome .celebration-intro { margin: 16px auto 0; }
 .welcome h2 em { color: var(--accent); font-weight: 400; }
 .welcome-copy { max-width: 440px; margin: 0 auto; color: var(--muted); font-size: .82rem; line-height: 1.9; }
 .tiny-flourish { display: block; margin-top: 12px; color: var(--accent); font-size: 1rem; }
@@ -102,7 +103,7 @@ body { margin: 0; background: #10080a; color: var(--ink); font-family: var(--san
 
 .celebration { background: var(--paper); }
 .celebration-intro { display: block; width: min(100%, 440px); max-width: 100%; margin: 0 auto 42px; color: var(--muted); font: 400 .9rem/1.8 var(--serif); text-align: center; }
-.welcome + .celebration { padding-top: 0; }
+.welcome + .celebration { padding-top: 12px; }
 .celebration .section-heading { margin-bottom: 31px; }
 .event-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
 .event-card { padding: 28px 22px 30px; border: 1px solid var(--line); background: rgba(255, 242, 233, .035); text-align: center; }
@@ -150,7 +151,12 @@ body { margin: 0; background: #10080a; color: var(--ink); font-family: var(--san
   .hero { min-height: max(660px, 100svh); padding-right: 20px; padding-left: 20px; }
   .hero::before { inset: 12px; }
   .hero h1 { font-size: clamp(5rem, 20vw, 6.8rem); }
-  .section-pad { padding: 65px 22px; }
+  .section-pad { padding: 44px 22px; }
+  .welcome { padding-bottom: 12px; }
+  .welcome + .celebration { padding-top: 0; }
+  .welcome-photo { width: 100%; margin-top: 12px; }
+  .welcome .celebration-intro { margin-top: 12px; font-size: .82rem; }
+  .tiny-flourish { margin-top: 8px; }
   .event-list { grid-template-columns: 1fr; gap: 10px; }
   .event-card { padding: 25px 18px 27px; }
   .celebration-gallery { grid-template-columns: 1fr; gap: 18px; }
