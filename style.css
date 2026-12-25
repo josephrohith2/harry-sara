@@ -136,8 +136,8 @@ body { margin: 0; background: #10080a; color: var(--ink); font-family: var(--san
 
 .closing { position: relative; display: grid; min-height: 540px; place-items: center; overflow: hidden; padding: 72px 24px; color: #fffaf2; text-align: center; isolation: isolate; }
 .closing::before { inset: 15px; }
-.closing-photo { object-position: center 48%; filter: none; }
-.closing-shade { position: absolute; z-index: -1; inset: 0; background: linear-gradient(180deg, rgba(27, 29, 26, .22), rgba(25, 28, 25, .42)); }
+.closing-photo { object-position: center 39%; filter: saturate(.96) sepia(.02); }
+.closing-shade { position: absolute; z-index: -1; inset: 0; background: linear-gradient(180deg, rgba(26, 14, 17, .34), rgba(25, 12, 16, .5)); }
 .closing-content .eyebrow { color: #ead3ad; }
 .closing-content h2 { margin: 15px 0 21px; color: #fffaf2; font: 400 clamp(2.3rem, 7vw, 3.5rem)/1.2 var(--serif); }
 .closing-names { margin: 0; color: #ead3ad; font: 400 3.2rem/1.15 var(--script); }
