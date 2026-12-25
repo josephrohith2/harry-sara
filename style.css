@@ -149,9 +149,18 @@ body { margin: 0; background: #10080a; color: var(--ink); font-family: var(--san
 .footer span { font-size: .54rem; letter-spacing: .1em; text-transform: uppercase; }
 
 @media (max-width: 560px) {
-  .hero { min-height: max(660px, 100svh); padding-right: 20px; padding-left: 20px; }
+  .hero { min-height: max(660px, 100svh); padding: 58px 16px 84px; }
   .hero::before { inset: 12px; }
-  .hero h1 { font-size: clamp(4rem, 16vw, 5.8rem); }
+  .hero-content { width: 100%; }
+  .hero-overline { font-size: .58rem; letter-spacing: .18em; }
+  .hero-ornament { margin: 13px 0 8px; }
+  .hero-intro { margin-bottom: 18px; font-size: .8rem; }
+  .hero h1 { font-size: clamp(3.5rem, 17vw, 5.4rem); line-height: .74; }
+  .hero h1 i { margin: 10px 0 8px; font-size: 1rem; }
+  .hero-promise { margin-top: 14px; font-size: .9rem; }
+  .hero-divider { margin: 15px auto 11px; }
+  .hero-date { font-size: .62rem; letter-spacing: .08em; }
+  .hero-location { font-size: .78rem; }
   .section-pad { padding: 44px 22px; }
   .welcome { padding-bottom: 12px; }
   .welcome + .celebration { padding-top: 0; }
@@ -168,13 +177,18 @@ body { margin: 0; background: #10080a; color: var(--ink); font-family: var(--san
   .qr-card-copy { min-width: 0; }
   .qr-card h3 { font-size: 1.05rem; }
   .qr-note { margin-left: 0; }
-  .closing { min-height: 480px; }
+  .closing { min-height: 500px; padding: 64px 18px; }
   .closing::before { inset: 12px; }
+  .closing-content { width: 100%; transform: translateY(50px); }
+  .closing-content h2 { font-size: clamp(1.85rem, 8.5vw, 2.45rem); line-height: 1.12; }
+  .closing-names { font-size: clamp(2rem, 11vw, 2.8rem); }
+  .closing-names span { font-size: .9rem; }
+  .closing-date { font-size: .62rem; letter-spacing: .14em; }
 }
 
 @media (max-width: 360px) {
   .hero { min-height: 650px; }
-  .hero h1 { font-size: 4rem; }
+  .hero h1 { font-size: clamp(3.3rem, 17vw, 4rem); }
   .hero-date { font-size: .63rem; }
   .moments-grid { gap: 7px; }
 }
